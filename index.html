@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>صائب تبریزی و دستور تاریخی خانلری | پروژه دانشگاهی</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;700;900&display=swap" rel="stylesheet">
+<style>
+  /* ===== متغیرهای رنگی هماهنگ با آرسس ===== */
+  :root{
+    --bg: #06080D;
+    --bg-soft: #0B0D12;
+    --card: rgba(255,255,255,0.03);
+    --card-hover: rgba(255,255,255,0.07);
+    --border: rgba(255,255,255,0.08);
+    --blue: #55A5FF;
+    --blue-soft: #65B9FF;
+    --purple: #8B5CF6;
+    --cyan: #5EEAD4;
+    --text: #E7EDF6;
+    --text-dim: #9AA8BB;
+    --text-faint: #6B7280;
+  }
+
+  *{ margin:0; padding:0; box-sizing:border-box; }
+
+  body{
+    font-family:'Vazirmatn', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.9;
+    overflow-x: hidden;
+    position: relative;
+  }
+
+  /* ===== پس‌زمینه گرادیانی و نقطه‌ای ===== */
+  body::before{
+    content:"";
+    position:fixed; inset:0; z-index:-2;
+    background:
+      radial-gradient(ellipse 60% 50% at 50% 0%, rgba(38,121,216,0.15), transparent 60%),
+      radial-gradient(ellipse 40% 40% at 90% 30%, rgba(139,92,246,0.10), transparent 60%),
+      radial-gradient(ellipse 40% 40% at 10% 80%, rgba(94,234,212,0.06), transparent 60%);
+  }
+  body::after{
+    content:"";
+    position:fixed; inset:0; z-index:-1;
+    background-image: radial-gradient(rgba(148,180,220,0.25) 0.6px, transparent 0.6px);
+    background-size: 26px 26px;
+    opacity:0.15;
+  }
+
+  /* ===== هدر ===== */
+  header{
+    position:fixed; top:0; left:0; right:0; z-index:100;
+    display:flex; align-items:center; justify-content:space-between;
+    padding:18px 6%;
+    backdrop-filter: blur(14px);
+    background: rgba(6,8,13,0.55);
+    border-bottom:1px solid var(--border);
+  }
+  .logo{
+    display:flex; align-items:center; gap:10px;
+    font-weight:900; font-size:1.1rem;
+    background: linear-gradient(to left, var(--cyan), var(--blue), var(--purple));
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  .logo span.dot{
+    width:9px; height:9px; border-radius:50%;
+    background: var(--blue);
+    box-shadow:0 0 12px var(--blue);
+    display:inline-block;
+  }
+  nav a{
+    color: var(--text-dim);
+    text-decoration:none;
+    font-size:0.9rem;
+    margin-inline-start:28px;
+    transition: color .25s;
+    position:relative;
+  }
+  nav a:hover{ color:#fff; }
+  nav a::after{
+    content:""; position:absolute; bottom:-6px; right:0;
+    width:100%; height:1px; background:var(--blue);
+    transform:scaleX(0); transform-origin:right; transition:transform .3s;
+  }
+  nav a:hover::after{ transform:scaleX(1); }
+  @media(max-width:720px){ nav{ display:none; } }
+
+  /* ===== هیرو ===== */
+  .hero{
+    min-height: 92vh;
+    display:flex; flex-direction:column;
+    align-items:center; justify-content:center;
+    text-align:center;
+    padding: 140px 6% 80px;
+    position:relative;
+  }
+  .hero .badge{
+    display:inline-flex; align-items:center; gap:8px;
+    padding:8px 18px; border-radius:999px;
+    border:1px solid rgba(85,165,255,0.25);
+    background: rgba(85,165,255,0.08);
+    color: var(--blue-soft);
+    font-size:0.8rem; font-weight:700;
+    margin-bottom:28px;
+  }
+  .hero .badge .ping{
+    width:8px; height:8px; border-radius:50%;
+    background: var(--blue);
+    box-shadow:0 0 0 0 rgba(85,165,255,0.7);
+    animation: ping 1.8s infinite;
+  }
+  @keyframes ping{
+    0%{ box-shadow:0 0 0 0 rgba(85,165,255,0.6); }
+    70%{ box-shadow:0 0 0 12px rgba(85,165,255,0); }
+    100%{ box-shadow:0 0 0 0 rgba(85,165,255,0); }
+  }
+  .hero h1{
+    font-size: clamp(2rem, 5vw, 3.6rem);
+    font-weight:900;
+    line-height:1.25;
+    max-width:900px;
+    margin-bottom:24px;
+  }
+  .hero h1 .grad{
+    background: linear-gradient(to left, var(--cyan), var(--blue), var(--purple));
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  .hero p.sub{
+    max-width:640px;
+    color: var(--text-dim);
+    font-size:1.05rem;
+    margin-bottom:40px;
+  }
+  .hero .actions{ display:flex; gap:16px; flex-wrap:wrap; justify-content:center; }
+  .btn{
+    padding:14px 32px; border-radius:999px;
+    font-weight:700; font-size:0.95rem;
+    text-decoration:none;
+    transition: all .3s;
+    border:1px solid transparent;
+    display:inline-block;
+  }
+  .btn-primary{
+    background: linear-gradient(to left, var(--blue), var(--purple));
+    color:#fff;
+    box-shadow:0 8px 30px rgba(85,165,255,0.25);
+  }
+  .btn-primary:hover{ transform:translateY(-2px); box-shadow:0 12px 40px rgba(85,165,255,0.4); }
+  .btn-ghost{
+    background: rgba(255,255,255,0.04);
+    border:1px solid var(--border);
+    color: var(--text);
+  }
+  .btn-ghost:hover{ background: rgba(255,255,255,0.08); }
+
+  /* ===== بخش‌های عمومی ===== */
+  section.block{
+    padding: 90px 6%;
+    max-width:1200px;
+    margin:0 auto;
+    position:relative;
+  }
+  .section-head{
+    text-align:center;
+    margin-bottom:60px;
+  }
+  .section-head .kicker{
+    display:inline-flex; align-items:center; gap:8px;
+    color: var(--blue-soft);
+    font-size:0.78rem; font-weight:800;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    margin-bottom:14px;
+  }
+  .section-head .kicker::before{
+    content:""; width:22px; height:1px; background:var(--blue);
+  }
+  .section-head h2{
+    font-size: clamp(1.6rem, 3.5vw, 2.5rem);
+    font-weight:900;
+    margin-bottom:14px;
+  }
+  .section-head p{
+    color: var(--text-dim);
+    max-width:640px;
+    margin:0 auto;
+    font-size:0.98rem;
+  }
+
+  /* ===== کارت‌های شیشه‌ای ===== */
+  .glass-grid{
+    display:grid;
+    gap:22px;
+    grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+  }
+  .glass-card{
+    background: var(--card);
+    border:1px solid var(--border);
+    border-radius:22px;
+    padding:30px;
+    transition: all .35s ease;
+    position:relative;
+    overflow:hidden;
+  }
+  .glass-card::before{
+    content:""; position:absolute; top:0; left:50%; transform:translateX(-50%);
+    width:80px; height:1px;
+    background: linear-gradient(to right, transparent, var(--blue), transparent);
+    opacity:0; transition:opacity .4s;
+  }
+  .glass-card:hover{
+    background: var(--card-hover);
+    border-color: rgba(85,165,255,0.3);
+    transform: translateY(-6px);
+    box-shadow:0 20px 60px rgba(59,130,246,0.10);
+  }
+  .glass-card:hover::before{ opacity:1; }
+  .glass-card .icon{
+    width:52px; height:52px; border-radius:14px;
+    display:flex; align-items:center; justify-content:center;
+    background: linear-gradient(135deg, rgba(85,165,255,0.18), rgba(139,92,246,0.18));
+    color: var(--blue-soft);
+    font-size:1.4rem; font-weight:900;
+    margin-bottom:20px;
+  }
+  .glass-card h3{
+    font-size:1.1rem; font-weight:800; margin-bottom:12px;
+  }
+  .glass-card p{
+    color: var(--text-dim); font-size:0.92rem;
+  }
+  .glass-card .tag-row{
+    display:flex; flex-wrap:wrap; gap:8px; margin-top:18px;
+  }
+  .tag{
+    font-size:0.7rem; font-weight:700;
+    padding:5px 12px; border-radius:999px;
+    background: rgba(85,165,255,0.10);
+    border:1px solid rgba(85,165,255,0.20);
+    color: var(--blue-soft);
+  }
+
+  /* ===== بلوک دو ستونی محتوا ===== */
+  .split{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:26px;
+    align-items:stretch;
+  }
+  @media(max-width:860px){ .split{ grid-template-columns:1fr; } }
+
+  .content-panel{
+    background: var(--card);
+    border:1px solid var(--border);
+    border-radius:26px;
+    padding:38px;
+    position:relative;
+    overflow:hidden;
+  }
+  .content-panel .panel-accent{
+    position:absolute; top:0; right:0;
+    width:120px; height:120px;
+    background: radial-gradient(circle, rgba(85,165,255,0.18), transparent 70%);
+    pointer-events:none;
+  }
+  .content-panel .panel-accent.purple{
+    background: radial-gradient(circle, rgba(139,92,246,0.18), transparent 70%);
+  }
+  .content-panel .eyebrow{
+    font-size:0.75rem; font-weight:800;
+    letter-spacing:2px; text-transform:uppercase;
+    color: var(--cyan);
+    margin-bottom:10px;
+  }
+  .content-panel h3{
+    font-size:1.4rem; font-weight:900; margin-bottom:18px;
+  }
+  .content-panel p{
+    color: var(--text-dim); font-size:0.95rem; margin-bottom:16px;
+  }
+  .content-panel ul{
+    list-style:none; padding:0; margin-top:18px;
+  }
+  .content-panel ul li{
+    position:relative;
+    padding-inline-start:24px;
+    margin-bottom:12px;
+    color: var(--text-dim);
+    font-size:0.92rem;
+  }
+  .content-panel ul li::before{
+    content:"◆";
+    position:absolute; right:0; top:2px;
+    color: var(--blue); font-size:0.7rem;
+  }
+  .content-panel .highlight{
+    color: var(--blue-soft); font-weight:700;
+  }
+
+  /* ===== جدول/لیست منابع ===== */
+  .source-list{
+    display:flex; flex-direction:column; gap:14px;
+    margin-top:26px;
+  }
+  .source-item{
+    display:flex; justify-content:space-between; align-items:center;
+    gap:16px;
+    background: rgba(255,255,255,0.02);
+    border:1px solid var(--border);
+    border-radius:14px;
+    padding:16px 20px;
+    transition: all .3s;
+  }
+  .source-item:hover{
+    background: rgba(255,255,255,0.05);
+    border-color: rgba(85,165,255,0.3);
+  }
+  .source-item .src-title{ font-weight:700; font-size:0.92rem; }
+  .source-item .src-meta{ color: var(--text-faint); font-size:0.8rem; }
+  .source-item .src-page{
+    font-family:monospace; font-size:0.85rem;
+    background: rgba(85,165,255,0.10);
+    border:1px solid rgba(85,165,255,0.20);
+    color: var(--blue-soft);
+    padding:4px 12px; border-radius:8px;
+    white-space:nowrap;
+  }
+
+  /* ===== فوتر ===== */
+  footer{
+    text-align:center;
+    padding:50px 6% 40px;
+    border-top:1px solid var(--border);
+    color: var(--text-faint);
+    font-size:0.85rem;
+    margin-top:40px;
+  }
+  footer .foot-brand{
+    font-weight:900; font-size:1rem;
+    background: linear-gradient(to left, var(--cyan), var(--blue), var(--purple));
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+    margin-bottom:8px;
+  }
+
+  /* ===== انیمیشن ورود ===== */
+  @keyframes fadeUp{
+    from{ opacity:0; transform:translateY(24px); }
+    to{ opacity:1; transform:translateY(0); }
+  }
+  .reveal{ animation: fadeUp .7s ease both; }
+  .d1{ animation-delay:.1s; } .d2{ animation-delay:.2s; } .d3{ animation-delay:.3s; }
+</style>
+</head>
+<body>
+
+<!-- هدر -->
+<header>
+  <div class="logo"><span class="dot"></span> پروژه ادبیات و زبان‌شناسی</div>
+  <nav>
+    <a href="#saeb">صائب تبریزی</a>
+    <a href="#khanlari">دستور خانلری</a>
+    <a href="#sources">منابع</a>
+  </nav>
+</header>
+
+<!-- هیرو -->
+<section class="hero">
+  <div class="badge"><span class="ping"></span> پروژه دانشگاهی — زبان و ادبیات فارسی</div>
+  <h1 class="reveal">از <span class="grad">مضمون‌آفرینی صائب</span><br>تا <span class="grad">دستور تاریخی خانلری</span></h1>
+  <p class="sub reveal d1">مروری بر سبک هندی و ویژگی‌های شعر صائب تبریزی، در کنار بحث «وجوه فعل» و «زمان آینده» در جلد دوم «تاریخ زبان فارسی» پرویز ناتل خانلری.</p>
+  <div class="actions reveal d2">
+    <a href="#saeb" class="btn btn-primary">شروع مطالعه</a>
+    <a href="#sources" class="btn btn-ghost">مشاهده منابع</a>
+  </div>
+</section>
+
+<!-- بخش صائب -->
+<section class="block" id="saeb">
+  <div class="section-head">
+    <div class="kicker">بخش اول</div>
+    <h2>صائب تبریزی؛ خلاق‌المضامین سبک هندی</h2>
+    <p>بزرگ‌ترین غزل‌سرای سبک هندی و از شاعران نامدار دوره صفویه که با مضمون‌آفرینی و تمثیل، مرزهای شعر فارسی را گسترش داد.</p>
+  </div>
+
+  <div class="glass-grid">
+    <div class="glass-card reveal">
+      <div class="icon">۰۱</div>
+      <h3>مضمون‌آفرینی</h3>
+      <p>صائب با نگاهی نکته‌سنج، از ساده‌ترین پدیده‌های پیرامون خود مضامین تازه می‌آفریند و رابطه‌های جدیدی بین امور ذهنی و عینی کشف می‌کند.</p>
+      <div class="tag-row"><span class="tag">خلاق‌المضامین</span><span class="tag">نگاه ژرف</span></div>
+    </div>
+    <div class="glass-card reveal d1">
+      <div class="icon">۰۲</div>
+      <h3>اسلوب معادله</h3>
+      <p>شگرد اصلی او در مضمون‌آفرینی؛ تمثیلی که در آن دو جزء مصراع اول با دو جزء مصراع دوم مقایسه می‌شود و معادله‌ای شعری برقرار می‌کند.</p>
+      <div class="tag-row"><span class="tag">تمثیل</span><span class="tag">معادله شعری</span></div>
+    </div>
+    <div class="glass-card reveal d2">
+      <div class="icon">۰۳</div>
+      <h3>تک‌بیتی‌ها</h3>
+      <p>در سبک هندی ارتباط ابیات یک غزل کمتر است و بنای شعر بر تک‌بیت‌ها استوار می‌شود؛ بسیاری از تک‌بیت‌های صائب به ضرب‌المثل تبدیل شده‌اند.</p>
+      <div class="tag-row"><span class="tag">ضرب‌المثل</span><span class="tag">تک‌بیت</span></div>
+    </div>
+    <div class="glass-card reveal d3">
+      <div class="icon">۰۴</div>
+      <h3>ترکیب‌سازی</h3>
+      <p>صائب در ساختن ترکیبات استعاری و واژگانی جدید توانایی بالایی داشت؛ ترکیب‌هایی مانند «فانوس خیال» از نوآوری‌های اوست.</p>
+      <div class="tag-row"><span class="tag">ترکیب استعاری</span><span class="tag">نوآوری</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- بخش خانلری -->
+<section class="block" id="khanlari">
+  <div class="section-head">
+    <div class="kicker">بخش دوم</div>
+    <h2>دستور تاریخی خانلری؛ وجوه فعل تا زمان آینده</h2>
+    <p>پرویز ناتل خانلری در جلد دوم «تاریخ زبان فارسی» به ساختار فعل در متون کهن فارسی پرداخته و نخستین پژوهش دقیق درباره زمان آینده را ارائه کرده است.</p>
+  </div>
+
+  <div class="split">
+    <div class="content-panel reveal">
+      <div class="panel-accent"></div>
+      <div class="eyebrow">وجوه فعل</div>
+      <h3>شیوه بیان نظر گوینده درباره فعل</h3>
+      <p>خانلری وجه فعل را به شیوه‌ای از استعمال فعل اطلاق می‌کند که گوینده از طریق آن، نظر خود را درباره جریان فعل بیان می‌کند.</p>
+      <ul>
+        <li>وجه <span class="highlight">اخباری</span> — بیان خبر و واقعیت</li>
+        <li>وجه <span class="highlight">التزامی</span> — بیان تردید، شرط و آرزو</li>
+        <li>وجه <span class="highlight">شرطی</span> — بیان شرط و نتیجه</li>
+        <li>وجه <span class="highlight">امری</span> — بیان فرمان و درخواست</li>
+      </ul>
+    </div>
+
+    <div class="content-panel reveal d1">
+      <div class="panel-accent purple"></div>
+      <div class="eyebrow" style="color:var(--purple);">زمان آینده</div>
+      <h3>تحول ساخت فعل آینده در فارسی</h3>
+      <p>خانلری نخستین کسی است که در «تاریخ زبان فارسی» با دقت بیشتری به ساخت فعل آینده و شیوه تحول و کاربرد آن پرداخته است. گستره تحقیق او تا اواخر قرن هفتم هجری می‌رسد.</p>
+      <ul>
+        <li>ساخت آینده با <span class="highlight">«خواه + ماضی ساده»</span></li>
+        <li>کاربرد <span class="highlight">«می/همی»</span> برای مفهوم استمرار در دوره اول نثر فارسی</li>
+        <li>«ی» در آخر فعل برای مفهوم <span class="highlight">عادت</span> (تاریخ زبان فارسی، ج ۲: ص ۲۳۵)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- بخش منابع -->
+<section class="block" id="sources">
+  <div class="section-head">
+    <div class="kicker">ارجاعات</div>
+    <h2>منابع و شماره صفحات</h2>
+    <p>شماره صفحات بر اساس نسخه‌ای است که در اختیار دارید؛ در صورت تفاوت نسخه‌ها، بازبینی لازم است.</p>
+  </div>
+
+  <div class="source-list">
+    <div class="source-item reveal">
+      <div>
+        <div class="src-title">تاریخ زبان فارسی — پرویز ناتل خانلری</div>
+        <div class="src-meta">جلد دوم · بحث وجوه فعل</div>
+      </div>
+      <div class="src-page">ص ۱۹۸ (؟)</div>
+    </div>
+    <div class="source-item reveal d1">
+      <div>
+        <div class="src-title">تاریخ زبان فارسی — پرویز ناتل خانلری</div>
+        <div class="src-meta">جلد دوم · بحث زمان آینده</div>
+      </div>
+      <div class="src-page">ص ۲۸۶</div>
+    </div>
+    <div class="source-item reveal d2">
+      <div>
+        <div class="src-title">تاریخ زبان فارسی — پرویز ناتل خانلری</div>
+        <div class="src-meta">جلد دوم · «می/همی» و مفهوم استمرار</div>
+      </div>
+      <div class="src-page">ص ۲۳۵</div>
+    </div>
+    <div class="source-item reveal d3">
+      <div>
+        <div class="src-title">دیوان صائب تبریزی</div>
+        <div class="src-meta">غزلیات · سبک هندی · مضمون‌آفرینی</div>
+      </div>
+      <div class="src-page">—</div>
+    </div>
+  </div>
+</section>
+
+<!-- فوتر -->
+<footer>
+  <div class="foot-brand">پروژه دانشگاهی — زبان و ادبیات فارسی</div>
+  <div>صائب تبریزی × تاریخ زبان فارسی خانلری · طراحی‌شده با الهام از تم تاریک و گرادیان‌های مدرن</div>
+</footer>
+
+</body>
+</html>
