@@ -1,452 +1,297 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0F2A1D">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#172b4d">
+<meta name="description" content="درس تعاملی وجوه فعل در زبان فارسی؛ آموزش وجه اخباری، التزامی، امری و ساخت زمان آینده همراه با مثال، فلش‌کارت و آزمون.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Parastoo:wght@400..700&display=swap" rel="stylesheet">
-<title>صائب تبریزی | شاه شاعران سبک هندی</title>
+<link href="https://fonts.googleapis.com/css2?family=Parastoo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<title>وجوه فعل و زمان آینده | درس تعاملی دستور زبان فارسی</title>
+
 <style>
+:root{--navy:#172b4d;--navy2:#223d65;--gold:#d8aa59;--gold-soft:#f8efdF;--paper:#f6f7fb;--white:#fff;--ink:#243047;--muted:#718096;--line:#e6eaf1;--green:#18866b;--red:#c45151;--shadow:0 14px 40px rgba(26,44,75,.08);--radius:20px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Vazirmatn",Tahoma,sans-serif;line-height:1.9}button{font:inherit;cursor:pointer}a{color:inherit;text-decoration:none}.topbar{height:72px;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}.topinner{max-width:1200px;height:100%;margin:auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-weight:800;color:var(--navy)}.brandmark{width:38px;height:38px;border-radius:12px;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-size:20px}.brand small{display:block;color:var(--muted);font-weight:500;font-size:11px;line-height:1.3}.toplinks{display:flex;gap:22px;color:#64748b;font-size:13px}.toplinks a:hover{color:var(--navy)}.top-action{border:0;background:var(--navy);color:#fff;padding:9px 17px;border-radius:12px;font-size:13px;font-weight:700}
+.hero{background:radial-gradient(circle at 15% 15%,#35547d 0,transparent 30%),linear-gradient(125deg,#142541,#223e67);color:#fff;overflow:hidden;position:relative}.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid rgba(255,255,255,.09);border-radius:50%;left:-110px;bottom:-260px;box-shadow:0 0 0 45px rgba(255,255,255,.025),0 0 0 90px rgba(255,255,255,.02)}.hero-inner{max-width:1200px;margin:auto;padding:64px 24px 58px;display:grid;grid-template-columns:1.35fr .65fr;gap:40px;align-items:center;position:relative;z-index:1}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#f0cc8b;background:rgba(216,170,89,.13);border:1px solid rgba(216,170,89,.3);border-radius:99px;padding:5px 13px;font-size:12px;font-weight:700}.hero h1{font-size:clamp(30px,4vw,48px);line-height:1.45;margin:18px 0 12px;max-width:720px}.hero p{color:#d4deec;max-width:680px;margin:0 0 25px;font-size:15px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.btn{border:0;border-radius:13px;padding:11px 19px;font-weight:700;font-size:13px;transition:.2s}.btn-primary{background:var(--gold);color:#182b48}.btn-primary:hover{transform:translateY(-2px);filter:brightness(1.04)}.btn-ghost{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);color:#fff}.hero-panel{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:22px;padding:22px;backdrop-filter:blur(8px)}.hero-panel h3{font-size:15px;margin:0 0 14px;color:#f5dba9}.hero-stat{display:flex;align-items:center;justify-content:space-between;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:13px;color:#e5ebf4}.hero-stat:last-child{border:0}.hero-stat b{color:#fff}
+.layout{max-width:1200px;margin:32px auto 80px;padding:0 24px;display:grid;grid-template-columns:260px minmax(0,1fr);gap:26px;align-items:start}.sidebar{position:sticky;top:94px;display:grid;gap:16px}.side-card,.content-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}.side-card{padding:18px}.side-title{font-size:13px;font-weight:800;margin:0 0 13px;color:var(--navy)}.progress-head{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-bottom:8px}.progress-track{height:8px;border-radius:99px;background:#edf0f5;overflow:hidden}.progress-fill{height:100%;width:0;background:linear-gradient(90deg,var(--gold),#edca89);border-radius:99px;transition:width .35s}.nav-list{display:grid;gap:5px}.nav-list a{display:flex;gap:10px;align-items:center;padding:8px 10px;border-radius:10px;font-size:12px;color:#65738a;transition:.2s}.nav-list a:hover,.nav-list a.active{background:#f1f4f9;color:var(--navy);font-weight:700}.nav-num{width:24px;height:24px;display:grid;place-items:center;background:#f1f3f7;border-radius:8px;font-size:10px;font-weight:700}.side-note{font-size:11px;color:var(--muted);line-height:1.8}.main{min-width:0}.section{margin-bottom:22px;scroll-margin-top:94px}.content-card{padding:27px}.section-kicker{font-size:11px;color:#b1843e;font-weight:800;letter-spacing:.2px}.section h2{font-size:23px;color:var(--navy);margin:3px 0 10px;line-height:1.6}.lead{color:#66748a;font-size:14px;margin:0 0 18px}.definition{background:#f4f7fb;border-right:4px solid var(--gold);border-radius:12px;padding:15px 17px;margin:18px 0;font-size:14px}.definition strong{color:var(--navy)}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.concept{border:1px solid var(--line);border-radius:16px;padding:17px;background:#fff}.concept .symbol{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--gold-soft);color:#966c2d;font-weight:800;margin-bottom:9px}.concept h3{margin:0 0 5px;font-size:15px;color:var(--navy)}.concept p{margin:0;color:var(--muted);font-size:12px}.concept button{border:0;background:none;color:#a47731;font-size:12px;font-weight:800;padding:8px 0 0}
+.example-box{border:1px solid #e7ebf2;border-radius:15px;padding:16px;margin:12px 0;background:#fff}.example-sentence{font-size:18px;font-weight:800;color:var(--navy);margin:0 0 8px}.example-sentence .verb{color:#b17c2d;background:#fff4df;padding:1px 6px;border-radius:6px}.example-meta{font-size:12px;color:var(--muted)}.reveal-btn{border:1px solid #e7d5b5;color:#936b30;background:#fffaf1;padding:6px 12px;border-radius:9px;font-size:11px;font-weight:700;margin-top:10px}.explanation{display:none;background:#f7f8fb;border-radius:10px;padding:11px;margin-top:10px;font-size:12px;color:#536176}.example-box.open .explanation{display:block}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;margin:15px 0}table{width:100%;border-collapse:collapse;min-width:480px;font-size:13px}th{background:#f3f5f9;color:var(--navy);font-weight:800}th,td{padding:11px 13px;text-align:right;border-bottom:1px solid var(--line)}tr:last-child td{border-bottom:0}.formula{background:var(--navy);color:#fff;padding:17px;border-radius:15px;text-align:center;margin:15px 0}.formula small{display:block;color:#c9d5e5;font-size:11px}.formula strong{display:block;color:#f2ce8e;font-size:21px;margin-top:5px}
+.note{background:#fff8e9;border:1px solid #f0dfbd;border-radius:13px;padding:13px 15px;font-size:12px;color:#765b2e;margin:14px 0}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.tab{border:1px solid var(--line);background:#fff;color:#68758a;border-radius:10px;padding:8px 13px;font-size:12px;font-weight:700}.tab.active{background:var(--navy);border-color:var(--navy);color:#fff}.tab-panel{display:none}.tab-panel.active{display:block}
+.interactive-example{background:#f7f9fc;border:1px solid var(--line);border-radius:16px;padding:18px;margin-top:15px}.interactive-example h3{margin:0 0 8px;font-size:15px;color:var(--navy)}.word-chips{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.word-chip{border:1px solid #dce3ed;background:#fff;padding:7px 13px;border-radius:10px;color:#526177;font-size:13px}.word-chip.selected{border-color:var(--gold);background:#fff5e3;color:#8b6429}.chip-result{font-size:12px;color:#5f6e82;min-height:28px}
+.flashcard{max-width:520px;margin:16px auto 8px;perspective:1000px}.flash-inner{min-height:190px;border-radius:18px;background:linear-gradient(135deg,#20395e,#172b4d);color:#fff;display:grid;place-items:center;text-align:center;padding:25px;cursor:pointer;transition:.35s;border:1px solid #314c72}.flash-inner.flipped{background:linear-gradient(135deg,#f7eddb,#fff8ed);color:var(--navy);border-color:#ead7b5}.flash-label{font-size:11px;color:#e9c98f;margin-bottom:9px}.flash-inner.flipped .flash-label{color:#a47731}.flash-term{font-size:23px;font-weight:800}.flash-hint{font-size:11px;opacity:.75;margin-top:12px}.flash-controls{display:flex;justify-content:center;align-items:center;gap:12px}.light-btn{border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 14px;font-size:12px;color:#526177}.quiz{border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0}.quiz-q{font-weight:800;color:var(--navy);margin-bottom:12px}.options{display:grid;gap:8px}.option{border:1px solid var(--line);background:#fff;border-radius:11px;padding:10px 13px;text-align:right;font-size:13px;color:#536176}.option:hover{border-color:#c9a76c}.option.chosen{border-color:var(--navy);background:#f1f5fa;color:var(--navy)}.option.correct{border-color:#8ac8b4;background:#eef9f5;color:#12694f}.option.wrong{border-color:#e4a1a1;background:#fff3f3;color:#a43e3e}.feedback{font-size:12px;margin-top:10px;color:#64748b;min-height:22px}.quiz-actions{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:14px}.score-panel{display:none;background:#f1f8f5;border:1px solid #cde7dc;border-radius:16px;padding:18px;margin-top:15px}.score-panel.show{display:block}.score-big{font-size:34px;color:var(--green);font-weight:800}.map{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}.map-node{border:1px solid var(--line);border-radius:14px;padding:13px;background:#fff;position:relative}.map-node h4{margin:0 0 5px;color:var(--navy);font-size:13px}.map-node p{margin:0;color:var(--muted);font-size:11px}.map-root{grid-column:1/-1;background:var(--navy);color:#fff;text-align:center;border-radius:14px;padding:14px;font-weight:800}.map-root small{display:block;color:#d5dfec;font-size:11px;font-weight:400}.map-node.future{border-color:#e8d5b2;background:#fffaf1}.summary-list{display:grid;gap:9px;padding:0;list-style:none}.summary-list li{display:flex;gap:10px;font-size:13px;color:#58677d}.check{width:22px;height:22px;flex:0 0 22px;background:#edf7f3;color:var(--green);border-radius:7px;display:grid;place-items:center;font-size:12px;font-weight:800}.footer{background:#142541;color:#d3dce8;padding:28px 24px;text-align:center;font-size:12px}.footer strong{color:#f0cf95}.mobile-menu{display:none}
+@media(max-width:900px){.layout{grid-template-columns:1fr}.sidebar{position:static;grid-template-columns:1fr 1fr}.hero-inner{grid-template-columns:1fr}.hero-panel{max-width:560px}.toplinks{display:none}.grid3{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.topinner{padding:0 15px}.top-action{padding:8px 11px;font-size:11px}.hero-inner{padding:42px 18px}.hero h1{font-size:29px}.layout{padding:0 13px;margin-top:17px}.sidebar{grid-template-columns:1fr}.content-card{padding:19px}.section h2{font-size:20px}.grid3{grid-template-columns:1fr}.map{grid-template-columns:1fr}.map-root{grid-column:1}.hero-panel{padding:17px}}
+
+/* ===== Visual identity adapted to the supplied reference ===== */
 :root{
-  --forest:#0F2A1D;
-  --green:#375534;
-  --leaf:#6B9071;
-  --sage:#AEC3B0;
-  --mist:#E3EED4;
-  --white:#FFFFFF;
-  --ink:#14251A;
-  --muted:#526456;
-  --line:rgba(15,42,29,.14);
-  --shadow:0 22px 60px rgba(15,42,29,.10);
+ --navy:#0F2A1D;--navy2:#375534;--gold:#6B9071;--gold-soft:#E3EED4;
+ --paper:#FFFFFF;--white:#FFFFFF;--ink:#14251A;--muted:#526456;
+ --line:rgba(15,42,29,.14);--green:#375534;--leaf:#6B9071;
+ --sage:#AEC3B0;--mist:#E3EED4;--forest:#0F2A1D;
+ --shadow:0 22px 60px rgba(15,42,29,.10);
 }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:88px}
-body{
-  margin:0;background:var(--white);color:var(--ink);
-  font-family:"Parastoo",serif;
-  overflow-x:hidden;line-height:1.8
-}
-a{color:inherit;text-decoration:none}
-button,input,textarea,select{font:inherit;font-family:"Parastoo",serif}
-::selection{background:var(--green);color:var(--white)}
-/* Text-only loading screen */
-.loader{
-  position:fixed;inset:0;z-index:1000;
-  display:grid;place-items:center;text-align:center;
-  background:var(--forest);color:var(--white);
-  transition:opacity .7s ease,visibility .7s ease
-}
-.loader.done{opacity:0;visibility:hidden}
-.loader-content{padding:24px;width:min(90%,560px)}
-.loader-title{
-  margin:0;font-size:clamp(25px,6vw,48px);font-weight:800;
-  letter-spacing:-1px;line-height:1.6;
-  animation:loaderTextIn 1.1s both ease-out
-}
-.loader-subtitle{
-  margin:10px 0 0;color:var(--sage);font-size:12px;
-  letter-spacing:2px;animation:loaderTextIn 1.1s .18s both ease-out
-}
-.loader-progress{
-  height:2px;width:min(180px,55%);margin:30px auto 0;
-  background:#ffffff30;overflow:hidden;border-radius:20px
-}
-.loader-progress:after{
-  content:"";display:block;width:38%;height:100%;
-  background:var(--mist);border-radius:20px;
-  animation:progressSlide 1.35s ease-in-out infinite
-}
-@keyframes loaderTextIn{
-  from{opacity:0;transform:translateY(18px);filter:blur(5px)}
-  to{opacity:1;transform:translateY(0);filter:blur(0)}
-}
-@keyframes progressSlide{from{transform:translateX(280%)}to{transform:translateX(-300%)}}
-/* Navigation */
-.nav{
-  position:fixed;z-index:50;top:0;left:0;right:0;min-height:74px;
-  padding:12px clamp(18px,6vw,88px);display:flex;align-items:center;
-  justify-content:space-between;gap:18px;
-  background:rgba(255,255,255,.92);backdrop-filter:blur(16px);
-  border-bottom:1px solid var(--line)
-}
-.brand{font-weight:900;color:var(--forest);white-space:nowrap}
-.nav-links{display:flex;gap:clamp(12px,2.1vw,26px);font-size:12px;color:var(--muted)}
-.nav-links a{transition:color .2s}
-.nav-links a:hover{color:var(--leaf)}
-.nav-cta{
-  border:1px solid var(--green);border-radius:30px;padding:8px 16px;
-  font-size:11px;color:var(--green);white-space:nowrap
-}
-section{padding:clamp(76px,9vw,112px) clamp(20px,8vw,130px);position:relative}
-.eyebrow{font-size:11px;letter-spacing:1.5px;color:var(--leaf);font-weight:800}
-.section-head{max-width:760px;margin:0 auto 48px;text-align:center}
-.section-head h2{font-size:clamp(28px,4.2vw,52px);line-height:1.55;color:var(--forest);margin:10px 0}
-.section-head p{color:var(--muted);line-height:2.2;font-size:14px}
-/* Hero: animated typography, no decorative symbols or illustrations */
-.hero{
-  min-height:100svh;padding-top:145px;padding-bottom:75px;
-  display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:5vw;
-  background:linear-gradient(135deg,var(--mist) 0%,var(--white) 58%,#F5F8F1 100%)
-}
-.hero h1{
-  font-size:clamp(40px,6.6vw,86px);line-height:1.45;letter-spacing:-2px;
-  color:var(--forest);margin:18px 0;font-weight:900
-}
-.hero h1 span{display:block;color:var(--green);animation:headlineReveal .9s .15s both}
-@keyframes headlineReveal{
-  from{opacity:0;transform:translateY(22px);clip-path:inset(0 0 100% 0)}
-  to{opacity:1;transform:translateY(0);clip-path:inset(0)}
-}
-.hero-lead{font-size:clamp(15px,1.5vw,19px);line-height:2.25;color:var(--muted);max-width:570px}
-.hero-quote{
-  margin-top:30px;padding-right:20px;border-right:2px solid var(--leaf);
-  font-size:clamp(16px,1.7vw,21px);line-height:2.1;color:var(--forest)
-}
-.hero-quote small{display:block;color:var(--muted);font-size:11px;margin-top:8px}
-.hero-actions{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
-.btn{
-  display:inline-flex;align-items:center;justify-content:center;
-  border:1px solid var(--forest);border-radius:40px;padding:12px 22px;
-  background:var(--forest);color:var(--white);font-size:12px;
-  cursor:pointer;transition:transform .25s,background .25s;min-height:44px
-}
-.btn:hover{transform:translateY(-3px);background:var(--green)}
-.btn.light{background:transparent;color:var(--forest);border-color:#37553470;box-shadow:none}
-.hero-art{
-  min-height:390px;display:flex;flex-direction:column;justify-content:center;
-  align-items:flex-start;position:relative;padding:clamp(8px,2vw,30px)
-}
-.hero-word{
-  display:block;color:var(--forest);font-size:clamp(52px,8vw,112px);
-  font-weight:900;line-height:1.25;letter-spacing:-3px;
-  animation:wordDrift 5s ease-in-out infinite
-}
-.hero-word:nth-child(2){color:var(--leaf);font-size:clamp(38px,6vw,78px);animation-delay:.4s}
-.hero-word:nth-child(3){color:var(--sage);font-size:clamp(30px,4.8vw,62px);animation-delay:.8s}
-@keyframes wordDrift{0%,100%{transform:translateX(0);opacity:.85}50%{transform:translateX(-12px);opacity:1}}
-.hero-note{margin-top:24px;color:var(--muted);font-size:10px;letter-spacing:2px}
-/* Dark section */
-.intro{background:var(--forest);color:var(--mist);overflow:hidden}
-.intro-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:6vw;align-items:center}
-.intro h2{font-size:clamp(30px,4vw,50px);line-height:1.6;margin:15px 0;color:var(--white)}
-.intro p{line-height:2.4;color:#E3EED4;font-size:15px}
-.info-card{
-  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.22);
-  border-radius:26px;padding:clamp(22px,3vw,30px)
-}
-.info-card h3{margin:0 0 18px;color:var(--mist);font-size:16px}
-.info-row{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.16);font-size:13px}
-.info-row:last-child{border:0}
-.info-row span:first-child{color:var(--sage)}
-.info-row span:last-child{color:var(--white);font-weight:600;text-align:left}
-/* Timeline */
-.timeline-section{background:var(--white)}
-.timeline{max-width:850px;margin:auto;position:relative}
-.timeline:before{content:"";position:absolute;right:15px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--green),var(--sage))}
-.time-item{position:relative;padding:0 55px 40px 0}
-.time-item:before{
-  content:"";position:absolute;right:7px;top:8px;width:17px;height:17px;
-  border-radius:50%;background:var(--white);border:4px solid var(--green);
-  box-shadow:0 0 0 5px rgba(55,85,52,.10)
-}
-.time-item .date{font-size:12px;color:var(--green);font-weight:800}
-.time-item h3{font-size:19px;color:var(--forest);margin:7px 0}
-.time-item p{font-size:13px;line-height:2.2;color:var(--muted);margin:0;max-width:700px}
-/* India dark-green section */
-.india{background:linear-gradient(135deg,var(--green),var(--forest));color:var(--white);overflow:hidden}
-.india .section-head h2{color:var(--white)}
-.india .section-head p{color:#E3EED4}
-.india .eyebrow{color:var(--sage)}
-.india-panel{
-  max-width:950px;margin:auto;border:1px solid rgba(255,255,255,.28);
-  border-radius:28px;padding:clamp(24px,5vw,56px);
-  background:rgba(255,255,255,.08)
-}
-.india-panel p{font-size:15px;line-height:2.5;color:var(--white);max-width:760px;margin-top:0}
-.india-stats{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
-.stat{border:1px solid rgba(255,255,255,.35);border-radius:16px;padding:14px 20px;min-width:140px}
-.stat strong{display:block;color:var(--mist);font-size:24px}
-.stat span{font-size:11px;color:#E3EED4}
-/* Cards */
-.style-section{background:var(--mist)}
-.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-.style-card{
-  min-height:245px;padding:25px 22px;border-radius:22px;
-  background:var(--white);border:1px solid var(--line);
-  box-shadow:0 12px 34px rgba(15,42,29,.06);
-  transition:transform .3s,box-shadow .3s
-}
-.style-card:hover{transform:translateY(-7px);box-shadow:var(--shadow)}
-.card-num{font-size:11px;color:var(--leaf);letter-spacing:1.5px}
-.style-card h3{font-size:18px;color:var(--forest);margin:24px 0 10px}
-.style-card p{font-size:12px;line-height:2.2;color:var(--muted)}
-.term{border:0;border-bottom:1px dashed var(--leaf);padding:0 1px;background:transparent;color:var(--green);font-weight:800;cursor:pointer}
-.term:hover{color:var(--forest);border-bottom-style:solid}
-/* Poems */
-.poems{background:var(--white)}
-.poem-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.poem-card{
-  border-radius:22px;min-height:215px;padding:clamp(22px,3vw,30px);
-  background:var(--mist);border:1px solid var(--line);
-  display:flex;flex-direction:column;justify-content:space-between;
-  transition:transform .3s,box-shadow .3s;cursor:pointer
-}
-.poem-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
-.poem-card blockquote{margin:0;color:var(--forest);font-size:clamp(16px,1.7vw,21px);line-height:2.2;font-weight:700}
-.poem-meaning{max-height:0;overflow:hidden;opacity:0;transition:.4s;color:var(--muted);font-size:12px;line-height:2.2}
-.poem-card.open .poem-meaning{max-height:140px;opacity:1;margin-top:16px}
-.poem-hint{font-size:10px;color:var(--green);margin-top:20px}
-/* Comparison */
-.compare{background:#F2F6EE}
-.compare-wrap{overflow-x:auto;border-radius:20px;background:var(--white);box-shadow:var(--shadow)}
-table{border-collapse:collapse;width:100%;min-width:570px;text-align:right}
-th,td{padding:18px 23px;border-bottom:1px solid #E5EBE2;font-size:13px;line-height:2}
-th{background:var(--forest);color:var(--white);font-size:14px}
-td{color:var(--ink)}
-td:first-child{color:var(--green);font-weight:800}
-/* Works */
-.works{background:var(--white)}
-.works-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.work-box{border-radius:22px;padding:clamp(22px,3vw,30px);background:var(--mist);border:1px solid var(--line)}
-.work-box h3{color:var(--forest);margin-top:0}
-.work-box p,.work-box li{font-size:13px;line-height:2.3;color:var(--muted)}
-.work-box ul{padding-right:20px}
-/* Sources and footer */
-.sources{background:var(--forest);color:var(--white);text-align:center;padding-top:70px;padding-bottom:70px}
-.sources h2{font-size:clamp(26px,4vw,36px);margin:0 0 18px;color:var(--white)}
-.sources p{font-size:12px;color:#E3EED4;line-height:2}
-.source-links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:24px}
-.source-links a{border:1px solid rgba(255,255,255,.4);padding:10px 17px;border-radius:30px;font-size:11px;transition:.2s}
-.source-links a:hover{background:rgba(255,255,255,.12)}
-footer{padding:24px;text-align:center;background:#091B12;color:#E3EED4;font-size:10px}
-/* Modal */
-.modal-backdrop{position:fixed;inset:0;background:rgba(4,17,10,.72);z-index:200;display:none;place-items:center;padding:18px;backdrop-filter:blur(6px)}
-.modal-backdrop.show{display:grid;animation:fade .2s}
-.modal{width:min(440px,100%);background:var(--white);border-radius:22px;padding:28px;box-shadow:0 25px 80px rgba(0,0,0,.25);position:relative;animation:pop .25s}
-.modal-label{font-size:10px;color:var(--leaf);letter-spacing:1.5px}
-.modal h3{font-size:23px;color:var(--forest);margin:12px 0}
-.modal p{font-size:14px;line-height:2.3;color:var(--muted);margin:0}
-.modal-close{position:absolute;left:16px;top:14px;border:0;background:var(--mist);color:var(--forest);width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:19px}
-@keyframes fade{from{opacity:0}to{opacity:1}}
-@keyframes pop{from{transform:translateY(12px) scale(.97);opacity:0}to{transform:none;opacity:1}}
-/* Scroll reveal */
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .75s,transform .75s}
-.reveal.visible{opacity:1;transform:none}
-/* Tablet */
-@media(max-width:900px){
-  .nav{padding-inline:22px}
-  .nav-links{gap:12px;font-size:11px}
-  .hero{grid-template-columns:1fr;padding-top:130px;text-align:center;min-height:auto}
-  .hero-lead{margin-inline:auto}
-  .hero-quote{max-width:620px;margin-inline:auto;text-align:center;border-right:0;border-top:2px solid var(--leaf);padding:18px 0 0}
-  .hero-actions{justify-content:center}
-  .hero-art{min-height:260px;align-items:center;padding:0}
-  .intro-grid{grid-template-columns:1fr;gap:35px}
-  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
-}
-/* Mobile */
-@media(max-width:600px){
-  html{scroll-padding-top:70px}
-  .nav{min-height:62px;padding:9px 16px}
-  .brand{font-size:13px}
-  .nav-links{display:none}
-  .nav-cta{font-size:10px;padding:7px 12px}
-  section{padding:72px 19px}
-  .hero{padding-top:112px;padding-bottom:55px;gap:12px}
-  .hero h1{font-size:clamp(36px,10vw,54px);letter-spacing:-1px;line-height:1.5}
-  .hero-lead{font-size:14px}
-  .hero-art{min-height:190px}
-  .hero-word{font-size:clamp(54px,16vw,82px)}
-  .hero-word:nth-child(2){font-size:clamp(40px,12vw,62px)}
-  .hero-word:nth-child(3){font-size:clamp(31px,9vw,48px)}
-  .section-head{margin-bottom:34px}
-  .section-head h2{font-size:29px}
-  .section-head p{font-size:13px}
-  .cards,.poem-grid,.works-grid{grid-template-columns:1fr}
-  .style-card{min-height:0}
-  .info-card{padding:21px}
-  .info-row{font-size:11px;gap:10px}
-  .info-row span:last-child{max-width:65%}
-  .time-item{padding-right:42px;padding-bottom:32px}
-  .time-item h3{font-size:17px}
-  .time-item p{font-size:12px}
-  .india-stats{display:grid;grid-template-columns:1fr 1fr}
-  .stat{min-width:0;padding:12px}
-  .stat strong{font-size:20px}
-  .poem-card{min-height:190px}
-  th,td{padding:13px 15px;font-size:12px}
-  .work-box{padding:22px}
-  .source-links{gap:8px}
-  .source-links a{font-size:10px;padding:9px 12px}
-}
-@media(prefers-reduced-motion:reduce){
-  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
-}
-</style>
+html,body,body *,button,input,textarea,select{font-family:"Parastoo",Tahoma,serif !important}
+body{background:#fff;color:#14251A;line-height:1.9}
+.topbar{background:rgba(255,255,255,.93);border-bottom-color:rgba(15,42,29,.14)}
+.brand,.section h2,.concept h3,.interactive-example h3,.quiz-q,
+.map-node h4,.summary-list strong{color:#0F2A1D}
+.brandmark{background:#0F2A1D;color:#E3EED4}
+.top-action{background:#0F2A1D;border-radius:30px}
+.hero{background:linear-gradient(135deg,#E3EED4 0%,#fff 58%,#F5F8F1 100%)}
+.hero:after{border-color:rgba(15,42,29,.08);box-shadow:0 0 0 45px rgba(15,42,29,.025),0 0 0 90px rgba(15,42,29,.02)}
+.hero h1{color:#0F2A1D}
+.hero p{color:#526456}
+.eyebrow{color:#6B9071;background:rgba(107,144,113,.12);border-color:rgba(107,144,113,.3)}
+.hero-panel{background:rgba(15,42,29,.88);border-color:rgba(15,42,29,.15)}
+.hero-panel h3{color:#E3EED4}
+.hero-stat{border-bottom-color:rgba(255,255,255,.16);color:#E3EED4}
+.hero-stat b{color:#fff}
+.btn-primary{background:#0F2A1D;color:#fff}
+.btn-primary:hover{background:#375534}
+.btn-ghost{background:transparent;border-color:rgba(15,42,29,.35);color:#0F2A1D}
+.side-card,.content-card{box-shadow:0 14px 38px rgba(15,42,29,.055);border-color:rgba(15,42,29,.12)}
+.progress-fill{background:linear-gradient(90deg,#6B9071,#AEC3B0)}
+.nav-list a:hover,.nav-list a.active{background:#E3EED4;color:#0F2A1D}
+.nav-num{background:#F1F6EE;color:#375534}
+.section-kicker{color:#6B9071}
+.definition{background:#F5F8F1;border-right-color:#6B9071}
+.concept .symbol{background:#E3EED4;color:#375534}
+.concept button{color:#375534}
+.example-sentence{color:#0F2A1D}
+.example-sentence .verb{color:#375534;background:#E3EED4}
+.reveal-btn{border-color:#AEC3B0;color:#375534;background:#F5F8F1}
+.formula{background:#0F2A1D}
+.formula strong{color:#E3EED4}
+.note{background:#F5F8F1;border-color:#AEC3B0;color:#375534}
+.tab.active{background:#0F2A1D;border-color:#0F2A1D}
+.word-chip.selected{border-color:#6B9071;background:#E3EED4;color:#0F2A1D}
+.flash-inner{background:linear-gradient(135deg,#375534,#0F2A1D);border-color:#375534}
+.flash-label{color:#AEC3B0}
+.flash-inner.flipped{background:linear-gradient(135deg,#E3EED4,#F5F8F1);color:#0F2A1D;border-color:#AEC3B0}
+.flash-inner.flipped .flash-label{color:#375534}
+.option:hover{border-color:#6B9071}
+.option.chosen{border-color:#375534;background:#F1F6EE;color:#0F2A1D}
+.option.correct{border-color:#8db39a;background:#eef7ef;color:#245c3d}
+.option.wrong{border-color:#dba5a5;background:#fff3f3;color:#a43e3e}
+.score-panel{background:#F1F7F1;border-color:#AEC3B0}
+.score-big{color:#375534}
+.map-root{background:#0F2A1D}
+.map-node.future{border-color:#AEC3B0;background:#F5F8F1}
+.check{background:#E3EED4;color:#375534}
+.footer{background:#0F2A1D;color:#E3EED4}
+@media(max-width:600px){.hero{background:linear-gradient(160deg,#E3EED4 0%,#fff 75%)}}
+\n</style>
 </head>
 <body>
-<div class="loader" id="loader" aria-label="در حال بارگذاری">
- <div class="loader-content">
-  <h1 class="loader-title">روایتی از جهان شعر فارسی</h1>
-  <p class="loader-subtitle">صائب تبریزی · شاعر خیال و مضمون</p>
-  <div class="loader-progress"></div>
+<header class="topbar">
+ <div class="topinner">
+  <a class="brand" href="#home"><span class="brandmark">ف</span><span>آموزش دستور فارسی<small>آزمایشگاه یادگیری زبان فارسی</small></span></a>
+  <nav class="toplinks"><a href="#lesson">درس</a><a href="#examples">مثال‌ها</a><a href="#flashcards">فلش‌کارت</a><a href="#final-exam">آزمون</a></nav>
+  <button class="top-action" onclick="document.querySelector('#lesson').scrollIntoView({behavior:'smooth'})">ادامه یادگیری ←</button>
  </div>
-</div>
-
-<nav class="nav">
- <a class="brand" href="#home">صائب تبریزی</a>
- <div class="nav-links">
-  <a href="#intro">معرفی</a><a href="#life">زندگی‌نامه</a><a href="#style">سبک شعری</a><a href="#poems">اشعار</a><a href="#works">آثار</a>
- </div>
- <a class="nav-cta" href="#sources">منابع پژوهش</a>
-</nav>
-
-<main>
+</header>
 <section class="hero" id="home">
- <div class="hero-copy reveal">
-  <div class="eyebrow">روایتی از شعر و اندیشه در روزگار صفوی</div>
-  <h1>صائب تبریزی،<span>شاه شاعران سبک هندی</span></h1>
-  <p class="hero-lead">جهانی از خیال‌های باریک، مضمون‌های تازه و نگاه‌هایی که در ساده‌ترین پدیده‌ها، معنایی تازه کشف می‌کنند.</p>
-  <div class="hero-quote">پاکان ستم ز جور فلک بیشتر کشند<br>گندم چو پاک گشت خورَد زخم آسیا
-   <small>صائب تبریزی</small>
+ <div class="hero-inner">
+  <div>
+   <span class="eyebrow">● درس تعاملی دستور زبان فارسی</span>
+   <h1>وجوه فعل در زبان فارسی<br>از شناخت وجه تا ساخت زمان آینده</h1>
+   <p>در این درس با وجه اخباری، التزامی و امری آشنا می‌شوی؛ سپس ساخت زمان آینده را تحلیل می‌کنی و با تمرین‌های مرحله‌ای، یادگیری خودت را می‌سنجی.</p>
+   <div class="hero-actions"><button class="btn btn-primary" onclick="document.querySelector('#lesson').scrollIntoView({behavior:'smooth'})">شروع درس <span>←</span></button><button class="btn btn-ghost" onclick="document.querySelector('#concept-map').scrollIntoView({behavior:'smooth'})">مشاهده نقشه مفهومی</button></div>
   </div>
-  <div class="hero-actions"><a class="btn" href="#intro">ورود به زندگی صائب</a><a class="btn light" href="#poems">خواندن چند بیت</a></div>
- </div>
- <div class="hero-art reveal">
-  <span class="hero-word">خیال</span>
-  <span class="hero-word">مضمون</span>
-  <span class="hero-word">غزل</span>
-  <div class="hero-note">روایت شعر در روزگار صفوی</div>
- </div>
-</section>
-
-<section class="intro" id="intro">
- <div class="intro-grid">
-  <div class="reveal">
-   <div class="eyebrow" style="color:#AEC3B0">01 / آشنایی با شاعر</div>
-   <h2>شاعری که از جزئیات، جهانی تازه می‌ساخت</h2>
-   <p>میرزا محمدعلی صائب تبریزی از برجسته‌ترین غزل‌سرایان سدهٔ یازدهم هجری و از نامدارترین شاعران روزگار صفوی است. شعر او با خیال‌پردازی، مضمون‌آفرینی و نگاه دقیق به تجربه‌های انسانی شناخته می‌شود. صائب در گسترش و تثبیت آنچه بعدها «سبک هندی» نام گرفت، جایگاهی برجسته دارد.</p>
-   <p>او در روزگار خود شهرتی فراوان یافت و به دربار شاه‌عباس دوم راه پیدا کرد. زندگی و سفرهایش، به‌ویژه اقامت چندساله در هند، بخشی مهم از روایت زندگی این شاعر است.</p>
+  <div class="hero-panel">
+   <h3>در این مسیر یاد می‌گیری</h3>
+   <div class="hero-stat"><span>وجوه اصلی فعل</span><b>۳ مبحث</b></div>
+   <div class="hero-stat"><span>ساخت و صرف آینده</span><b>۶ شخص</b></div>
+   <div class="hero-stat"><span>تمرین‌های مرحله‌ای</span><b>تعاملی</b></div>
+   <div class="hero-stat"><span>آزمون پایانی</span><b>۱۰ پرسش</b></div>
   </div>
-  <aside class="info-card reveal">
-   <h3>شناسنامه شاعر</h3>
-   <div class="info-row"><span>نام کامل</span><span>میرزا محمدعلی صائب تبریزی</span></div>
-   <div class="info-row"><span>دوره</span><span>صفوی</span></div>
-   <div class="info-row"><span>سبک</span><span>هندی / اصفهانی</span></div>
-   <div class="info-row"><span>لقب</span><span>ملک‌الشعرای دربار شاه‌عباس دوم</span></div>
-   <div class="info-row"><span>آرامگاه</span><span>اصفهان، محلهٔ لنبان</span></div>
-  </aside>
  </div>
 </section>
+<div class="layout">
+ <aside class="sidebar">
+  <div class="side-card">
+   <h3 class="side-title">پیشرفت یادگیری</h3>
+   <div class="progress-head"><span>میزان پیشرفت درس</span><b id="progressText">۰٪</b></div>
+   <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+   <p class="side-note" id="progressNote">با مطالعه بخش‌ها و تکمیل فعالیت‌ها، نوار پیشرفت کامل می‌شود.</p>
+  </div>
+  <div class="side-card">
+   <h3 class="side-title">فهرست درس</h3>
+   <nav class="nav-list">
+    <a href="#lesson"><span class="nav-num">۰۱</span> مفهوم وجه فعل</a>
+    <a href="#indicative"><span class="nav-num">۰۲</span> وجه اخباری</a>
+    <a href="#subjunctive" onclick="document.querySelector('#subjunctive').scrollIntoView({behavior:'smooth'});return false"><span class="nav-num">۰۳</span> وجه التزامی</a>
+    <a href="#imperative"><span class="nav-num">۰۴</span> وجه امری</a>
+    <a href="#future"><span class="nav-num">۰۵</span> زمان آینده</a>
+    <a href="#examples"><span class="nav-num">۰۶</span> آزمایشگاه مثال‌ها</a>
+    <a href="#flashcards"><span class="nav-num">۰۷</span> فلش‌کارت</a>
+    <a href="#concept-map"><span class="nav-num">۰۸</span> نقشه مفهومی</a>
+    <a href="#final-exam"><span class="nav-num">۰۹</span> آزمون نهایی</a>
+   </nav>
+  </div>
+  <div class="side-card"><h3 class="side-title">راهنمای مطالعه</h3><p class="side-note">ابتدا مفهوم هر وجه را بخوان، سپس مثال تعاملی آن را باز کن. در پایان با فلش‌کارت و آزمون، آموخته‌هایت را مرور کن.</p></div>
+ </aside>
+ <main class="main">
+  <section class="section content-card" id="lesson">
+   <span class="section-kicker">بخش اول · مبانی</span><h2>وجه فعل چیست؟</h2>
+   <p class="lead">وجه، شیوه‌ای است که گوینده با آن نگرش خود را نسبت به وقوع یا تحقق رویداد نشان می‌دهد.</p>
+   <div class="definition"><strong>تعریف ساده:</strong> زمان به ما می‌گوید رویداد چه موقع اتفاق می‌افتد؛ وجه نشان می‌دهد گوینده آن را چگونه مطرح می‌کند: به‌صورت خبر، خواست و احتمال، یا فرمان و درخواست.</div>
+   <div class="grid3">
+    <article class="concept"><div class="symbol">ا</div><h3>اخباری</h3><p>برای گزارش، بیان واقعیت یا طرح یک رویداد در قالب خبر.</p><button onclick="document.querySelector('#indicative').scrollIntoView({behavior:'smooth'})">یادگیری بیشتر ←</button></article>
+    <article class="concept"><div class="symbol">ت</div><h3>التزامی</h3><p>برای بیان خواست، احتمال، آرزو، ضرورت و موقعیت‌های وابسته.</p><button onclick="document.querySelector('#subjunctive').scrollIntoView({behavior:'smooth'})">یادگیری بیشتر ←</button></article>
+    <article class="concept"><div class="symbol">ا</div><h3>امری</h3><p>برای فرمان، درخواست، توصیه و نهی از انجام یک عمل.</p><button onclick="document.querySelector('#imperative').scrollIntoView({behavior:'smooth'})">یادگیری بیشتر ←</button></article>
+   </div>
+   <div class="note">نکته: در تحلیل دقیق، باید میان «وجه دستوری فعل» و «معنای جمله در بافت» تفاوت گذاشت. واژه‌ای مانند «شاید» می‌تواند احتمال را برساند، اما برای تشخیص وجه، صورت خود فعل نیز باید بررسی شود.</div>
+  </section>
 
-<section class="timeline-section" id="life">
- <div class="section-head reveal"><div class="eyebrow">02 / مسیر زندگی</div><h2>از اصفهان تا هند و بازگشت</h2><p>ایستگاه‌های مهم زندگی صائب را در یک نگاه مرور کنیم.</p></div>
- <div class="timeline">
-  <article class="time-item reveal"><div class="date">حدود ۱۰۰۰ هجری قمری</div><h3>تولد و ریشه‌های خانوادگی</h3><p>تاریخ دقیق تولد صائب روشن نیست. دربارهٔ محل تولد او دیدگاه‌های متفاوتی وجود دارد؛ با این حال، خاندانش تبریزی بودند.</p></article>
-  <article class="time-item reveal"><div class="date">دوران کودکی و نوجوانی</div><h3>زندگی در اصفهان</h3><p>پدر صائب بازرگان بود و خانواده در روزگار شاه‌عباس اول به اصفهان و محلهٔ عباس‌آباد کوچ کردند.</p></article>
-  <article class="time-item reveal"><div class="date">پس از جوانی</div><h3>سفر حج و مشهد</h3><p>صائب به حج رفت و در بازگشت، سفری نیز به مشهد داشت.</p></article>
-  <article class="time-item reveal"><div class="date">۱۰۳۴ هجری قمری</div><h3>آغاز سفر به هند</h3><p>صائب از اصفهان راهی هند شد و در مسیر و ادامهٔ سفر، با چهره‌های ادبی و سیاسی آن روزگار ارتباط پیدا کرد.</p></article>
-  <article class="time-item reveal"><div class="date">۱۰۴۲ هجری قمری</div><h3>بازگشت به اصفهان</h3><p>او به ایران بازگشت و در روزگار شاه‌عباس دوم به مقام ملک‌الشعرایی رسید.</p></article>
-  <article class="time-item reveal"><div class="date">۱۰۸۶ یا ۱۰۸۷ هجری قمری</div><h3>پایان زندگی</h3><p>صائب در اصفهان درگذشت. آرامگاه او در محلهٔ لنبان اصفهان قرار دارد.</p></article>
- </div>
-</section>
+  <section class="section content-card" id="indicative">
+   <span class="section-kicker">بخش دوم · وجه اول</span><h2>وجه اخباری</h2>
+   <p class="lead">وجه اخباری برای بیان خبر، گزارش یک رویداد، عادت یا واقعیتی عمومی به کار می‌رود.</p>
+   <div class="definition"><strong>ساخت نمونه مضارع اخباری:</strong> پیشوند «میـ» + بن مضارع + شناسه؛ مانند «می‌خوانم».</div>
+   <div class="table-wrap"><table><thead><tr><th>شخص</th><th>صرف فعل «رفتن»</th><th>تحلیل</th></tr></thead><tbody><tr><td>من</td><td>می‌روم</td><td>اول‌شخص مفرد</td></tr><tr><td>تو</td><td>می‌روی</td><td>دوم‌شخص مفرد</td></tr><tr><td>او</td><td>می‌رود</td><td>سوم‌شخص مفرد</td></tr><tr><td>ما</td><td>می‌رویم</td><td>اول‌شخص جمع</td></tr><tr><td>شما</td><td>می‌روید</td><td>دوم‌شخص جمع</td></tr><tr><td>آن‌ها</td><td>می‌روند</td><td>سوم‌شخص جمع</td></tr></tbody></table></div>
+   <div class="example-box"><p class="example-sentence">دانشجو هر روز <span class="verb">مطالعه می‌کند</span>.</p><div class="example-meta">فعل: مطالعه می‌کند · وجه: اخباری · زمان: حالِ عادتی</div><button class="reveal-btn" onclick="toggleExample(this)">تحلیل جمله را ببین</button><div class="explanation">گوینده یک عادت یا روال تکرارشونده را گزارش می‌کند؛ بنابراین فعل در ساخت مضارع اخباری آمده است.</div></div>
+  </section>
 
-<section class="india" id="india">
- <div class="section-head reveal"><div class="eyebrow" style="color:#AEC3B0">03 / فصل سفر</div><h2>هفت سال در هند</h2><p>سفری که بخشی از تجربهٔ زیسته و مسیر ادبی صائب شد.</p></div>
- <div class="india-panel reveal">
-  <p>صائب در سال ۱۰۳۴ هجری قمری به هند رفت. ظفرخان، حاکم کابل و شاعری ادیب، از او استقبال کرد. پس از آنکه ظفرخان در روزگار شاه‌جهان به دکن رفت، صائب نیز همراه او شد. صائب حدود هفت سال در هند ماند و در سال ۱۰۴۲ هجری قمری به ایران بازگشت.</p>
-  <div class="india-stats"><div class="stat"><strong>۱۰۳۴ ق</strong><span>آغاز سفر به هند</span></div><div class="stat"><strong>حدود ۷ سال</strong><span>مدت اقامت</span></div><div class="stat"><strong>۱۰۴۲ ق</strong><span>بازگشت به ایران</span></div></div>
- </div>
-</section>
+  <section class="section content-card" id="subjunctive">
+   <span class="section-kicker">بخش سوم · وجه دوم</span><h2>وجه التزامی</h2>
+   <p class="lead">وجه التزامی معمولاً در بافت‌هایی مانند خواست، آرزو، احتمال، شک، ضرورت و شرط به کار می‌رود.</p>
+   <div class="definition"><strong>ساخت رایج:</strong> پیشوند «بـ» + بن مضارع + شناسه؛ مانند «بخوانم»، «بروی» و «بروند». برخی فعل‌ها صورت‌های ویژه دارند؛ مانند «باشم»، «بدهم» و «بگویم».</div>
+   <div class="table-wrap"><table><thead><tr><th>شخص</th><th>فعل «رفتن» در التزامی</th></tr></thead><tbody><tr><td>من</td><td>بروم</td></tr><tr><td>تو</td><td>بروی</td></tr><tr><td>او</td><td>برود</td></tr><tr><td>ما</td><td>برویم</td></tr><tr><td>شما</td><td>بروید</td></tr><tr><td>آن‌ها</td><td>بروند</td></tr></tbody></table></div>
+   <div class="example-box"><p class="example-sentence">امیدوارم در امتحان <span class="verb">موفق شوم</span>.</p><div class="example-meta">فعل: شوم · وجه: التزامی · مفهوم: آرزو</div><button class="reveal-btn" onclick="toggleExample(this)">تحلیل جمله را ببین</button><div class="explanation">موفق شدن به‌صورت یک واقعیت قطعی گزارش نشده، بلکه آرزوی گوینده است. «شوم» صورت مضارع التزامی فعل «شدن» است.</div></div>
+   <div class="note">همیشه وجود «شاید»، «امیدوارم» یا «لازم است» به‌تنهایی برای تعیین وجه کافی نیست؛ فعل و ساخت نحوی جمله را نیز بررسی کن.</div>
+  </section>
 
-<section class="style-section" id="style">
- <div class="section-head reveal"><div class="eyebrow">04 / جهان شعری صائب</div><h2>چطور شعر صائب را بشناسیم؟</h2><p>برای فهم زبان و شیوهٔ او، چند ویژگی کلیدی را باید بشناسیم. روی اصطلاحات خط‌دار کلیک کن تا توضیح کوتاهشان را ببینی.</p></div>
- <div class="cards">
-  <article class="style-card reveal"><div class="card-num">01 — ساختار</div><h3><button class="term" data-term="اسلوب معادله">اسلوب معادله</button></h3><p>در این شیوه، شاعر یک اندیشه را مطرح می‌کند و در مصراع دیگر، با نمونه یا تصویری ملموس آن را روشن‌تر می‌سازد.</p></article>
-  <article class="style-card reveal"><div class="card-num">02 — خیال</div><h3><button class="term" data-term="مضمون‌سازی">مضمون‌سازی</button></h3><p>آفرینش پیوندهای تازه میان اشیا، تجربه‌ها و مفاهیم؛ همان جایی که خیال شاعر به کشف معنایی تازه می‌رسد.</p></article>
-  <article class="style-card reveal"><div class="card-num">03 — بیت</div><h3><button class="term" data-term="استقلال ابیات">استقلال ابیات</button></h3><p>بسیاری از بیت‌ها به‌تنهایی معنایی کامل و قابل دریافت دارند و برای فهم آن‌ها همیشه به بیت پیشین وابسته نیستیم.</p></article>
-  <article class="style-card reveal"><div class="card-num">04 — موسیقی</div><h3><button class="term" data-term="ردیف اسمی">ردیف اسمی</button></h3><p>در بخشی از غزل‌های صائب، ردیف از اسم‌ها ساخته می‌شود؛ ویژگی‌ای که به موسیقی و ساختار شعر او رنگ خاصی می‌دهد.</p></article>
- </div>
- <div style="text-align:center;margin-top:28px;color:#375534;font-size:11px">واژه‌های خط‌دار در بخش‌های مختلف صفحه نیز قابل انتخاب‌اند.</div>
-</section>
+  <section class="section content-card" id="imperative">
+   <span class="section-kicker">بخش چهارم · وجه سوم</span><h2>وجه امری</h2>
+   <p class="lead">وجه امری برای درخواست انجام دادن یا انجام ندادن کاری به کار می‌رود و معمولاً مخاطب آن شخص دوم است.</p>
+   <div class="formula"><small>ساخت رایج امر مثبت</small><strong>بـ + بن مضارع</strong></div>
+   <div class="table-wrap"><table><thead><tr><th>مصدر</th><th>بن مضارع</th><th>امر مثبت</th><th>نهی</th></tr></thead><tbody><tr><td>رفتن</td><td>رو</td><td>برو</td><td>نرو</td></tr><tr><td>خواندن</td><td>خوان</td><td>بخوان</td><td>نخوان</td></tr><tr><td>نوشتن</td><td>نویس</td><td>بنویس</td><td>ننویس</td></tr><tr><td>دیدن</td><td>بین</td><td>ببین</td><td>نبین</td></tr><tr><td>گفتن</td><td>گو</td><td>بگو</td><td>نگو</td></tr></tbody></table></div>
+   <div class="grid3"><article class="concept"><div class="symbol">+</div><h3>امر مثبت</h3><p>کتاب را بخوان.</p></article><article class="concept"><div class="symbol">−</div><h3>نهی</h3><p>کتاب را نخوان.</p></article><article class="concept"><div class="symbol">♡</div><h3>درخواست مؤدبانه</h3><p>لطفاً کمی صبر کنید.</p></article></div>
+   <div class="note">امر همیشه به معنای دستور از موضع قدرت نیست؛ لحن، واژه‌های احترام و موقعیت ارتباطی می‌توانند آن را به درخواست یا توصیه تبدیل کنند.</div>
+  </section>
 
-<section class="poems" id="poems">
- <div class="section-head reveal"><div class="eyebrow">05 / از دیوان صائب</div><h2>چند پنجره به جهان شعر</h2><p>روی هر کارت بزن تا برداشت کوتاهی از بیت نمایان شود.</p></div>
- <div class="poem-grid">
-  <article class="poem-card reveal" tabindex="0"><blockquote>پاکان ستم ز جور فلک بیشتر کشند<br>گندم چو پاک گشت خورَد زخم آسیا</blockquote><div class="poem-meaning">پاکی و بی‌آلایشی همیشه مانع رنج نمی‌شود؛ همان‌طور که گندم پاک در آسیاب بیشتر در معرض خرد شدن است.</div><div class="poem-hint">برای دیدن معنی، لمس کن +</div></article>
-  <article class="poem-card reveal" tabindex="0"><blockquote>کلید قفل اجابت زبان خاموش است<br>قبول نیست دعا، تا دعا توانی کرد</blockquote><div class="poem-meaning">بیت بر ارزش خاموشی و راز درونی در تجربهٔ دعا تأکید می‌کند؛ برداشتی شاعرانه از نسبت گفتن و سکوت.</div><div class="poem-hint">برای دیدن معنی، لمس کن +</div></article>
-  <article class="poem-card reveal" tabindex="0"><blockquote>به فکر معنی نازک چو مو شدم باریک<br>چه غم ز موی‌شکافان خرده‌بین دارم</blockquote><div class="poem-meaning">گوینده خود را در جست‌وجوی معنایی ظریف و دقیق فرسوده کرده و از خرده‌گیری دیگران هراسی ندارد.</div><div class="poem-hint">برای دیدن معنی، لمس کن +</div></article>
-  <article class="poem-card reveal" tabindex="0"><blockquote>شکست شیشهٔ دل را مگو صدایی نیست<br>که این صدا به قیامت بلند خواهد شد</blockquote><div class="poem-meaning">رنج شکستن دل شاید در ظاهر شنیده نشود، اما اثر و پیامد آن بسیار عمیق و ماندگار است.</div><div class="poem-hint">برای دیدن معنی، لمس کن +</div></article>
-  <article class="poem-card reveal" tabindex="0"><blockquote>شاه و گدا به دیدهٔ دریادلان یکی است<br>پوشیده است پست و بلند زمین در آب</blockquote><div class="poem-meaning">نگاه بلند و فراخ، تفاوت‌های ظاهری مقام و جایگاه را کم‌رنگ می‌کند؛ همان‌گونه که آب پستی و بلندی زمین را می‌پوشاند.</div><div class="poem-hint">برای دیدن معنی، لمس کن +</div></article>
- </div>
-</section>
+  <section class="section content-card" id="future">
+   <span class="section-kicker">بخش پنجم · زمان</span><h2>زمان آینده در زبان فارسی</h2>
+   <p class="lead">ساخت معیار آینده با صرف فعل کمکی «خواستن» و آوردن بن ماضی فعل اصلی ساخته می‌شود.</p>
+   <div class="formula"><small>فرمول ساخت آینده</small><strong>صورت صرف‌شدهٔ «خواستن» + بن ماضی فعل اصلی</strong></div>
+   <p>برای نمونه، مصدر «نوشتن» دارای بن ماضی «نوشت» است. با افزودن صورت‌های صرف‌شدهٔ «خواستن»، فعل آینده ساخته می‌شود:</p>
+   <div class="table-wrap"><table><thead><tr><th>شخص</th><th>فعل کمکی</th><th>بن ماضی</th><th>صورت آینده</th></tr></thead><tbody><tr><td>من</td><td>خواهم</td><td>نوشت</td><td><strong>خواهم نوشت</strong></td></tr><tr><td>تو</td><td>خواهی</td><td>نوشت</td><td><strong>خواهی نوشت</strong></td></tr><tr><td>او</td><td>خواهد</td><td>نوشت</td><td><strong>خواهد نوشت</strong></td></tr><tr><td>ما</td><td>خواهیم</td><td>نوشت</td><td><strong>خواهیم نوشت</strong></td></tr><tr><td>شما</td><td>خواهید</td><td>نوشت</td><td><strong>خواهید نوشت</strong></td></tr><tr><td>آن‌ها</td><td>خواهند</td><td>نوشت</td><td><strong>خواهند نوشت</strong></td></tr></tbody></table></div>
+   <h3 style="color:var(--navy);font-size:16px;margin-top:22px">منفی‌سازی آینده</h3>
+   <p class="lead">برای منفی کردن، پیشوند «نـ» به فعل کمکی اضافه می‌شود:</p>
+   <div class="example-box"><p class="example-sentence">من <span class="verb">نخواهم رفت</span>.</p><div class="example-meta">نـ + خواهم + رفت</div></div>
+   <h3 style="color:var(--navy);font-size:16px">آینده یا مضارع اخباری؟</h3>
+   <div class="table-wrap"><table><thead><tr><th>جمله</th><th>ساخت دستوری</th><th>زمان مورد اشاره</th></tr></thead><tbody><tr><td>فردا به دانشگاه می‌روم.</td><td>مضارع اخباری</td><td>آینده</td></tr><tr><td>فردا به دانشگاه خواهم رفت.</td><td>ساخت آینده</td><td>آینده</td></tr></tbody></table></div>
+   <div class="note">تفاوت مهم: هر دو جمله به آینده اشاره دارند، اما فقط «خواهم رفت» ساخت صرفی آینده دارد. مضارع اخباری نیز با کمک قیدهایی مانند «فردا» می‌تواند معنای آینده پیدا کند.</div>
+   <h3 style="color:var(--navy);font-size:16px">کاربردهای معنایی آینده</h3>
+   <div class="tabs"><button class="tab active" data-tab="future1">پیش‌بینی</button><button class="tab" data-tab="future2">وعده و تعهد</button><button class="tab" data-tab="future3">برنامه</button><button class="tab" data-tab="future4">حدس</button></div>
+   <div class="tab-panel active" id="future1"><div class="example-box"><p class="example-sentence">فردا هوا سرد <span class="verb">خواهد شد</span>.</p><div class="example-meta">کاربرد: پیش‌بینی رویداد آینده</div></div></div>
+   <div class="tab-panel" id="future2"><div class="example-box"><p class="example-sentence">این موضوع را پیگیری <span class="verb">خواهم کرد</span>.</p><div class="example-meta">کاربرد: وعده یا تعهد گوینده</div></div></div>
+   <div class="tab-panel" id="future3"><div class="example-box"><p class="example-sentence">هفته آینده به کتابخانه <span class="verb">خواهم رفت</span>.</p><div class="example-meta">کاربرد: بیان برنامه</div></div></div>
+   <div class="tab-panel" id="future4"><div class="example-box"><p class="example-sentence">او اکنون در خانه <span class="verb">خواهد بود</span>.</p><div class="example-meta">کاربرد: حدس درباره وضعیت کنونی؛ زمان صوری آینده لزوماً به آینده واقعی اشاره نمی‌کند.</div></div></div>
+  </section>
 
-<section class="compare" id="compare">
- <div class="section-head reveal"><div class="eyebrow">06 / دو چهره از سبک هندی</div><h2>صائب و بیدل؛ دو مسیر در یک افق</h2><p>مقایسه‌ای کوتاه بر اساس محورهای مطرح‌شده در گزارش پژوهش.</p></div>
- <div class="compare-wrap reveal"><table><thead><tr><th>محور مقایسه</th><th>صائب تبریزی</th><th>بیدل دهلوی</th></tr></thead><tbody>
- <tr><td>شاخهٔ سبک</td><td>شاخهٔ ایرانی سبک هندی</td><td>شاخهٔ هندی سبک هندی</td></tr>
- <tr><td>زبان و بیان</td><td>روان‌تر و سرشار از امثال و حکم</td><td>ترکیبات خاص و دشوارتر</td></tr>
- <tr><td>درون‌مایه</td><td>جاری‌بودن عشق در اجزای هستی و طبیعت</td><td>گرایش‌های عرفانی، اخلاقی و فلسفی</td></tr>
- </tbody></table></div>
-</section>
+  <section class="section content-card" id="examples">
+   <span class="section-kicker">بخش ششم · یادگیری با کشف</span><h2>آزمایشگاه مثال‌ها</h2><p class="lead">روی هر جمله کلیک کن تا فعل، وجه و دلیل دستوری آن را بررسی کنی.</p>
+   <div class="interactive-example">
+    <h3>جمله را انتخاب کن</h3>
+    <div class="word-chips">
+     <button class="word-chip" data-example="0">دانشجو درس می‌خواند.</button>
+     <button class="word-chip" data-example="1">امیدوارم موفق شوم.</button>
+     <button class="word-chip" data-example="2">در را ببند.</button>
+     <button class="word-chip" data-example="3">فردا خواهم آمد.</button>
+     <button class="word-chip" data-example="4">شاید او بیاید.</button>
+     <button class="word-chip" data-example="5">فردا امتحان می‌دهم.</button>
+    </div>
+    <div class="chip-result" id="exampleResult">یک جمله را انتخاب کن تا تحلیل آن نمایش داده شود.</div>
+   </div>
+  </section>
 
-<section class="works" id="works">
- <div class="section-head reveal"><div class="eyebrow">07 / میراث ادبی</div><h2>آثار و جایگاه صائب</h2><p>دیوانی گسترده که بخش عمدهٔ آن را غزل تشکیل می‌دهد.</p></div>
- <div class="works-grid">
-  <article class="work-box reveal"><h3>دیوان و سروده‌ها</h3><p>دربارهٔ شمار ابیات صائب، رقم‌هایی از حدود شصت هزار تا صدوبیست هزار بیت ذکر شده است. جز چند هزار بیت قصیده، مثنوی ناتمام «قندهارنامه» و چند قطعه، بخش عمدهٔ آثار او غزل است.</p><ul><li>دیوان صائب با تصحیح محمد قهرمان در هفت جلد منتشر شده است.</li><li>متن بسیاری از غزل‌های او در گنجور در دسترس است.</li><li>از گزیده‌های منسوب به آثار او می‌توان به «مرآت‌الجمال»، «آرایش نگار»، «میخانه» و «واجب‌الحفظ» اشاره کرد.</li><li>از صائب غزل‌هایی به زبان ترکی نیز نقل شده است.</li></ul></article>
-  <article class="work-box reveal"><h3>اصطلاحات ادبی در این صفحه</h3><p>در این گزارش، اصطلاحات تخصصی به‌صورت پنجره‌های توضیحی کوتاه طراحی شده‌اند تا خواننده هنگام مطالعه، بدون ترک صفحه با مفهوم آن‌ها آشنا شود.</p><p><button class="term" data-term="سبک هندی">سبک هندی</button>، <button class="term" data-term="غزل">غزل</button>، <button class="term" data-term="قصیده">قصیده</button> و <button class="term" data-term="مثنوی">مثنوی</button> را انتخاب کن.</p></article>
- </div>
-</section>
+  <section class="section content-card" id="flashcards">
+   <span class="section-kicker">بخش هفتم · مرور فعال</span><h2>فلش‌کارت‌های یادگیری</h2><p class="lead">برای دیدن پاسخ، کارت را لمس یا انتخاب کن. با دکمه‌ها بین کارت‌ها حرکت کن.</p>
+   <div class="flashcard"><div class="flash-inner" id="flashInner" role="button" tabindex="0" aria-label="نمایش پاسخ فلش کارت" onclick="flipCard()"><div><div class="flash-label" id="flashLabel">پرسش ۱ از ۶</div><div class="flash-term" id="flashTerm">وجه فعل چیست؟</div><div class="flash-hint" id="flashHint">برای مشاهده پاسخ کلیک کن</div></div></div></div>
+   <div class="flash-controls"><button class="light-btn" onclick="moveCard(-1)">→ قبلی</button><span id="flashCount" style="font-size:12px;color:var(--muted)">۱ / ۶</span><button class="light-btn" onclick="moveCard(1)">بعدی ←</button></div>
+  </section>
 
-<section class="sources" id="sources">
- <div class="eyebrow" style="color:#AEC3B0">پایان روایت</div>
- <h2>برای مطالعهٔ بیشتر</h2>
- <p>این صفحه بر پایهٔ گزارش محتوایی ارائه‌شده برای پروژه تنظیم شده است. برای بررسی جزئیات زندگی و متن اشعار، به منابع زیر مراجعه کنید.</p>
- <div class="source-links">
-  <a href="https://fa.wikipedia.org/wiki/صائب_تبریزی" target="_blank" rel="noopener">ویکی‌پدیا · صائب تبریزی</a>
-  <a href="https://www.iranketab.ir/book/21575-saib-tabrizi" target="_blank" rel="noopener">ایران‌کتاب</a>
-  <a href="https://ganjoor.net/saeb" target="_blank" rel="noopener">گنجور · دیوان صائب</a>
-  <a href="https://azadisq.com/" target="_blank" rel="noopener">آزادی‌اس‌کیو</a>
- </div>
-</section>
-</main>
-<footer>پروژهٔ دانشگاهی ادبیات فارسی · صائب تبریزی و جهان شعر او</footer>
+  <section class="section content-card" id="concept-map">
+   <span class="section-kicker">بخش هشتم · سازمان‌دهی دانش</span><h2>نقشه مفهومی درس</h2><p class="lead">ارتباط میان وجه، زمان و ساخت‌های اصلی فعل را در یک نگاه ببین.</p>
+   <div class="map">
+    <div class="map-root">فعل در زبان فارسی<small>ساخت دستوری · زمان · وجه</small></div>
+    <div class="map-node"><h4>وجه اخباری</h4><p>گزارش و خبر؛ مانند «می‌روم» و «رفتم»</p></div>
+    <div class="map-node"><h4>وجه التزامی</h4><p>خواست، احتمال، آرزو و ضرورت؛ مانند «بروم»</p></div>
+    <div class="map-node"><h4>وجه امری</h4><p>فرمان و درخواست؛ مانند «برو» و «نرو»</p></div>
+    <div class="map-node future"><h4>زمان آینده</h4><p>خواستنِ صرف‌شده + بن ماضی؛ مانند «خواهم رفت»</p></div>
+    <div class="map-node"><h4>نکته تحلیلی</h4><p>وجه با زمان متفاوت است؛ یک ساخت می‌تواند به زمان دیگری اشاره کند.</p></div>
+   </div>
+  </section>
 
-<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
- <div class="modal"><button class="modal-close" id="modal-close" aria-label="بستن">×</button><div class="modal-label">واژه‌نامهٔ کوچک ادبی</div><h3 id="modal-title"></h3><p id="modal-text"></p></div>
+  <section class="section content-card" id="final-exam">
+   <span class="section-kicker">بخش نهم · سنجش یادگیری</span><h2>آزمون نهایی درس</h2><p class="lead">به ۱۰ پرسش پاسخ بده. در پایان، نمره از ۲۰ و بازخورد آموزشی را دریافت می‌کنی.</p>
+   <div class="progress-head"><span id="examProgressText">پرسش ۱ از ۱۰</span><b id="examPercent">۰٪</b></div><div class="progress-track"><div class="progress-fill" id="examProgress"></div></div>
+   <div id="examArea"></div>
+   <div class="quiz-actions"><button class="light-btn" id="prevQuestion" onclick="changeQuestion(-1)" disabled>پرسش قبلی</button><button class="btn btn-primary" id="nextQuestion" onclick="changeQuestion(1)">پرسش بعدی ←</button></div>
+   <div class="score-panel" id="scorePanel"><div class="score-big" id="scoreNumber">۲۰</div><strong id="scoreTitle">آفرین!</strong><p id="scoreMessage" style="font-size:13px;color:#567064;margin-bottom:0"></p><button class="light-btn" onclick="restartExam()" style="margin-top:12px">تکرار آزمون</button></div>
+  </section>
+  <section class="section content-card" id="summary">
+   <span class="section-kicker">مرور پایانی</span><h2>خلاصه نکات کلیدی</h2>
+   <ul class="summary-list">
+    <li><span class="check">✓</span><span>وجه، نگرش گوینده نسبت به رویداد را نشان می‌دهد؛ زمان، موقعیت رویداد را نسبت به لحظه سخن گفتن مشخص می‌کند.</span></li>
+    <li><span class="check">✓</span><span>وجه اخباری برای گزارش و خبر، وجه التزامی برای خواست و احتمال و وجه امری برای فرمان و درخواست به کار می‌رود.</span></li>
+    <li><span class="check">✓</span><span>ساخت رایج التزامی با «بـ» و بن مضارع شکل می‌گیرد؛ اما برخی فعل‌ها صورت ویژه دارند.</span></li>
+    <li><span class="check">✓</span><span>امر معمولاً مخاطب دوم‌شخص دارد و نهی در بسیاری از صورت‌ها با «نـ» ساخته می‌شود.</span></li>
+    <li><span class="check">✓</span><span>ساخت معیار آینده: صورت صرف‌شده «خواستن» + بن ماضی فعل اصلی؛ مانند «خواهیم دید».</span></li>
+    <li><span class="check">✓</span><span>مضارع اخباری می‌تواند با قید زمان، به آینده اشاره کند؛ اما از نظر ساخت با آینده مرکب متفاوت است.</span></li>
+   </ul>
+  </section>
+ </main>
 </div>
-
+<footer class="footer">پروژه آموزشی دانشگاهی · <strong>وجوه فعل و زمان آینده در زبان فارسی</strong><br>طراحی‌شده برای یادگیری مرحله‌ای و تعاملی دستور زبان فارسی</footer>
 <script>
-const glossary={
- "اسلوب معادله":"شیوه‌ای در شعر، به‌ویژه در سبک هندی، که در آن یک مصراع اندیشه یا حکمی را بیان می‌کند و مصراع دیگر با مثال یا تصویری مستقل، آن را روشن می‌سازد.",
- "مضمون‌سازی":"آفرینش معنا و تصویر تازه از راه پیوند دادن چیزهایی که در نگاه نخست ارتباط آشکاری با هم ندارند. مضمون‌سازی از ویژگی‌های برجستهٔ شعر سبک هندی است.",
- "استقلال ابیات":"ویژگی‌ای که در آن هر بیت می‌تواند تا اندازه‌ای معنای مستقل و کامل داشته باشد و برای دریافت مفهوم خود الزاماً به بیت قبل یا بعد وابسته نباشد.",
- "ردیف اسمی":"ردیفی در پایان مصراع‌های هم‌قافیهٔ شعر که از یک اسم یا گروه اسمی تشکیل شده باشد.",
- "سبک هندی":"شیوه‌ای در شعر فارسی که با مضمون‌های تازه، خیال‌پردازی دقیق، باریک‌اندیشی و پیوندهای تصویری غیرمنتظره شناخته می‌شود. در ایران گاه از آن با عنوان سبک اصفهانی نیز یاد شده است.",
- "غزل":"قالبی از شعر فارسی که معمولاً از چند بیت هم‌وزن و هم‌قافیه تشکیل می‌شود و اغلب موضوعاتی چون عشق، عرفان، اخلاق و تجربه‌های انسانی را بیان می‌کند.",
- "قصیده":"قالبی از شعر فارسی با ساختار و قافیه‌ای مشخص که معمولاً از غزل بلندتر است و می‌تواند در مدح، پند، وصف یا موضوعات دیگر سروده شود.",
- "مثنوی":"قالبی شعری که در آن هر بیت قافیهٔ مستقل خود را دارد؛ به همین دلیل برای روایت‌های بلند، داستان‌ها و منظومه‌ها مناسب است."
-};
-const modal=document.getElementById('modal');
-document.querySelectorAll('.term').forEach(btn=>btn.addEventListener('click',()=>{
- const key=btn.dataset.term;document.getElementById('modal-title').textContent=key;
- document.getElementById('modal-text').textContent=glossary[key]||'برای این اصطلاح هنوز توضیحی ثبت نشده است.';
- modal.classList.add('show');
-}));
-function closeModal(){modal.classList.remove('show')}
-document.getElementById('modal-close').addEventListener('click',closeModal);
-modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
-document.querySelectorAll('.poem-card').forEach(card=>{
- const toggle=()=>{card.classList.toggle('open');card.querySelector('.poem-hint').textContent=card.classList.contains('open')?'برای بستن، دوباره لمس کن −':'برای دیدن معنی، لمس کن +'};
- card.addEventListener('click',toggle);
- card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle()}});
-});
-const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
-window.addEventListener('load',()=>setTimeout(()=>document.getElementById('loader').classList.add('done'),1200));
+const fa=n=>String(n).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);
+function toggleExample(btn){btn.parentElement.classList.toggle('open');btn.textContent=btn.parentElement.classList.contains('open')?'بستن تحلیل':'تحلیل جمله را ببین';}
+const sections=[...document.querySelectorAll('main .section')];
+const seen=new Set();
+const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){seen.add(e.target.id);updateProgress();document.querySelectorAll('.nav-list a').forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id));}})},{threshold:.18});
+sections.forEach(s=>observer.observe(s));
+function updateProgress(){let p=Math.round(seen.size/sections.length*100);document.getElementById('progressFill').style.width=p+'%';document.getElementById('progressText').textContent=fa(p)+'٪';document.getElementById('progressNote').textContent=p===100?'همه بخش‌های درس را مرور کردی؛ حالا دانش خودت را بسنج.':'با مطالعه بخش‌ها و تکمیل فعالیت‌ها، نوار پیشرفت کامل می‌شود.';}
+const examples=[
+['دانشجو درس می‌خواند.','می‌خواند','مضارع اخباری','ساخت فعل با «میـ» و شناسه آمده و جمله یک روال یا خبر را بیان می‌کند.'],
+['امیدوارم موفق شوم.','شوم','مضارع التزامی','فعل «شوم» در بافت آرزو و امید آمده است و صورت التزامی فعل شدن است.'],
+['در را ببند.','ببند','امری','گوینده از مخاطب می‌خواهد عملی را انجام دهد؛ فعل دوم‌شخص امری است.'],
+['فردا خواهم آمد.','خواهم آمد','آینده','«خواهم» صورت صرف‌شده فعل کمکی خواستن و «آمد» بن ماضی فعل اصلی است.'],
+['شاید او بیاید.','بیاید','مضارع التزامی','فعل «بیاید» صورت التزامی آمدن است و با مفهوم احتمال همراه شده است.'],
+['فردا امتحان می‌دهم.','می‌دهم','مضارع اخباری با دلالت آینده','ساخت فعل مضارع اخباری است، اما قید «فردا» زمان مورد اشاره را آینده می‌کند.']
+];
+document.querySelectorAll('[data-example]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-example]').forEach(x=>x.classList.remove('selected'));b.classList.add('selected');let e=examples[+b.dataset.example];document.getElementById('exampleResult').innerHTML='<strong style="color:#172b4d">'+e[1]+' · '+e[2]+'</strong><br>'+e[3];}));
+document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-tab]').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.tab-panel').forEach(x=>x.classList.toggle('active',x.id===b.dataset.tab));}));
+const cards=[
+['وجه فعل چیست؟','مقوله‌ای دستوری است که نگرش گوینده نسبت به وقوع یا تحقق رویداد را نشان می‌دهد.'],
+['وجه اخباری چه کاربردی دارد؟','برای گزارش، خبر، بیان عادت یا واقعیتی عمومی؛ مانند «او می‌خواند».'],
+['وجه التزامی چه مفاهیمی دارد؟','خواست، آرزو، احتمال، شک، ضرورت و شرط؛ مانند «امیدوارم بیاید».'],
+['وجه امری چگونه به کار می‌رود؟','برای فرمان، درخواست، توصیه یا نهی؛ مانند «برو» و «نرو».'],
+['ساخت آینده چیست؟','صورت صرف‌شده فعل کمکی «خواستن» + بن ماضی فعل اصلی؛ مانند «خواهم نوشت».'],
+['تفاوت «می‌روم» و «خواهم رفت» چیست؟','«می‌روم» مضارع اخباری است که ممکن است به آینده اشاره کند؛ «خواهم رفت» ساخت دستوری آینده دارد.']
+];let cardIndex=0,flipped=false;
+function renderCard(){document.getElementById('flashLabel').textContent='کارت '+fa(cardIndex+1)+' از '+fa(cards.length);document.getElementById('flashTerm').textContent=flipped?cards[cardIndex][1]:cards[cardIndex][0];document.getElementById('flashHint').textContent=flipped?'برای بازگشت کلیک کن':'برای مشاهده پاسخ کلیک کن';document.getElementById('flashInner').classList.toggle('flipped',flipped);document.getElementById('flashCount').textContent=fa(cardIndex+1)+' / '+fa(cards.length);}
+function flipCard(){flipped=!flipped;renderCard()}function moveCard(d){cardIndex=(cardIndex+d+cards.length)%cards.length;flipped=false;renderCard()}document.getElementById('flashInner').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();flipCard()}});renderCard();
+const questions=[
+{q:'کدام گزینه تعریف دقیق‌تری از «وجه فعل» ارائه می‌دهد؟',o:['زمان وقوع رویداد','نگرش گوینده نسبت به وقوع رویداد','شخص و شمار نهاد','ریشه تاریخی فعل'],a:1,e:'وجه نگرش گوینده به رویداد را نشان می‌دهد؛ زمان موقعیت آن را مشخص می‌کند.'},
+{q:'در جمله «دانش‌آموزان درس می‌خوانند»، وجه فعل چیست؟',o:['امری','التزامی','اخباری','آینده'],a:2,e:'«می‌خوانند» مضارع اخباری است و خبر یا روال را بیان می‌کند.'},
+{q:'کدام فعل مضارع التزامی است؟',o:['می‌رود','رفت','برود','برو'],a:2,e:'«برود» صورت مضارع التزامی فعل رفتن است.'},
+{q:'کدام جمله دارای فعل امری است؟',o:['او کتاب می‌خواند.','شاید بیاید.','کتاب را باز کن.','خواهم نوشت.'],a:2,e:'«باز کن» از مخاطب انجام عمل را درخواست می‌کند.'},
+{q:'بن ماضی مصدر «نوشتن» کدام است؟',o:['نویس','نوشت','نوشته','می‌نویس'],a:1,e:'بن ماضی «نوشتن»، «نوشت» است.'},
+{q:'کدام گزینه ساخت درست آینده برای اول‌شخص جمع است؟',o:['خواهند رفت','خواهیم رفت','خواهی رفت','خواهم رفت'],a:1,e:'صورت اول‌شخص جمع فعل خواستن «خواهیم» است.'},
+{q:'در منفی‌سازی فعل آینده «نخواهم دید»، پیشوند نفی به کدام بخش افزوده شده است؟',o:['بن ماضی فعل اصلی','شناسه مستقل','فعل کمکی خواستن','قید زمان'],a:2,e:'«نـ» پیش از صورت صرف‌شده فعل کمکی خواستن قرار می‌گیرد.'},
+{q:'در جمله «فردا به دانشگاه می‌روم»، ساخت فعل چیست؟',o:['آینده مرکب','مضارع اخباری با دلالت آینده','ماضی استمراری','مضارع التزامی'],a:1,e:'ساخت «می‌روم» مضارع اخباری است؛ قید فردا آن را به آینده ارجاع می‌دهد.'},
+{q:'کدام گزینه نهی است؟',o:['بخوان','نخوان','می‌خوانی','خواهی خواند'],a:1,e:'«نخوان» صورت منفی امری یا نهی است.'},
+{q:'در جمله «او اکنون در خانه خواهد بود»، فعل آینده چه کاربردی دارد؟',o:['فرمان','حدس درباره وضعیت کنونی','گزارش قطعی گذشته','نهی'],a:1,e:'ساخت آینده گاهی برای بیان حدس درباره وضعیت کنونی نیز به کار می‌رود.'}
+];let qIndex=0,answers=Array(questions.length).fill(null),submitted=false;
+function renderQuestion(){let q=questions[qIndex];document.getElementById('examArea').innerHTML='<div class="quiz"><div class="quiz-q">'+fa(qIndex+1)+'. '+q.q+'</div><div class="options">'+q.o.map((v,i)=>'<button class="option '+(answers[qIndex]===i?'chosen':'')+'" onclick="chooseAnswer('+i+')" '+(submitted?'disabled':'')+'>'+fa(i+1)+') '+v+'</button>').join('')+'</div><div class="feedback" id="qFeedback">'+(submitted?q.e:'یک گزینه را انتخاب کن.')+'</div></div>';document.getElementById('examProgressText').textContent='پرسش '+fa(qIndex+1)+' از '+fa(questions.length);let pct=Math.round((qIndex+1)/questions.length*100);document.getElementById('examPercent').textContent=fa(pct)+'٪';document.getElementById('examProgress').style.width=pct+'%';document.getElementById('prevQuestion').disabled=qIndex===0;document.getElementById('nextQuestion').textContent=qIndex===questions.length-1?(submitted?'مشاهده نتیجه':'ثبت آزمون'):'پرسش بعدی ←';}
+function chooseAnswer(i){if(submitted)return;answers[qIndex]=i;renderQuestion();}
+function changeQuestion(d){if(qIndex===questions.length-1&&d===1){if(!submitted){if(answers.some(a=>a===null)){alert('لطفاً به همه پرسش‌ها پاسخ بده.');return;}submitted=true;renderQuestion();document.getElementById('nextQuestion').textContent='مشاهده نتیجه';return;}showScore();return;}qIndex=Math.max(0,Math.min(questions.length-1,qIndex+d));renderQuestion();}
+function showScore(){let correct=answers.reduce((s,a,i)=>s+(a===questions[i].a?1:0),0),score=correct*2;document.getElementById('scoreNumber').textContent=fa(score)+' از ۲۰';document.getElementById('scoreTitle').textContent=score>=18?'تسلط عالی!':score>=14?'عملکرد خوب':'نیاز به مرور';document.getElementById('scoreMessage').textContent='از '+fa(questions.length)+' پرسش، به '+fa(correct)+' پرسش پاسخ صحیح دادی. '+(score>=14?'برای تثبیت یادگیری، نکات خلاصه را یک‌بار دیگر مرور کن.':'بخش‌های وجه‌ها و ساخت آینده را دوباره بخوان و سپس آزمون را تکرار کن.');document.getElementById('scorePanel').classList.add('show');document.getElementById('scorePanel').scrollIntoView({behavior:'smooth',block:'center'});document.getElementById('nextQuestion').disabled=true;document.getElementById('prevQuestion').disabled=true;}
+function restartExam(){qIndex=0;answers=Array(questions.length).fill(null);submitted=false;document.getElementById('scorePanel').classList.remove('show');document.getElementById('nextQuestion').disabled=false;renderQuestion();}
+renderQuestion();
 </script>
 </body>
 </html>
